@@ -81,4 +81,23 @@ Fotky z mobilu před nahráním zmenšete, stačí šířka kolem 1600 px.
 
 ## Když se změna neprojeví
 
-Klikněte nahoře na záložku **Actions**. Zelená fajfka znamená, že web je aktualizovaný. Červený křížek znamená chybu, web ale dál běží v poslední funkční verzi. V takovém případě se ozvěte správci webu.
+Klikněte nahoře na záložku **Actions**. Zelená fajfka znamená, že web je aktualizovaný. Červený křížek znamená chybu, web ale dál běží v poslední funkční verzi.
+
+## Ruční znovusestavení webu
+
+Web se po každé uložené změně sestaví sám. Ručně ho můžete sestavit znovu, když:
+
+- sestavení skončilo červeným křížkem kvůli výpadku na straně GitHubu,
+- změna se po několika minutách na webu neobjevila,
+- vás o to požádá správce webu.
+
+Postup:
+
+1. Klikněte nahoře na záložku **Actions**.
+2. Vlevo vyberte **Sestavení a zveřejnění webu**.
+3. Vpravo klikněte na **Run workflow** a v okénku ještě jednou na zelené **Run workflow**.
+4. Po chvíli se v seznamu objeví nový běh. Zelená fajfka znamená hotovo, obvykle do dvou minut.
+
+U jednoho konkrétního neúspěšného běhu můžete také kliknout na jeho název a vpravo nahoře zvolit **Re-run all jobs**.
+
+Pokud ani opakované sestavení neskončí zelenou fajfkou, chyba je nejspíš v posledně upraveném souboru. Ozvěte se správci webu a napište, co jste měnili.
