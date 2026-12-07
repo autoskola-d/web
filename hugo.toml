@@ -1,0 +1,47 @@
+# Konfigurace webu. Běžné úpravy obsahu se dělají ve složce content/, sem není potřeba sahat.
+
+baseURL = "https://autoskola-d.cz/"
+languageCode = "cs"
+title = "Autoškola D"
+timeZone = "Europe/Prague"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term", "rss"]
+
+[params]
+  description = "Individuální výcvik řidičů sk. B, kondiční jízdy a vrácení řidičského průkazu. Praha 6."
+  telefon = "603 236 334"
+  email = "autoskola@autoskola-d.cz"
+
+[markup.goldmark.parser]
+  # #nadpis-bez-diakritiky, např. „Přestup z jiné autoškoly“ → #prestup-z-jine-autoskoly
+  autoHeadingIDType = "github-ascii"
+
+[markup.goldmark.extensions.typographer]
+  # Uvozovky píšeme česky „takto“ ručně, anglické nahrazování vypínáme.
+  leftDoubleQuote = "&bdquo;"
+  rightDoubleQuote = "&ldquo;"
+
+[[menus.main]]
+  name = "Kurz ŘP B"
+  pageRef = "/kurz-b"
+  weight = 10
+[[menus.main]]
+  name = "Kondiční jízdy"
+  pageRef = "/kondicni-jizdy"
+  weight = 20
+[[menus.main]]
+  name = "Vrácení ŘP"
+  pageRef = "/vraceni-ridicaku"
+  weight = 30
+[[menus.main]]
+  name = "Ceník"
+  pageRef = "/cenik"
+  weight = 40
+[[menus.main]]
+  name = "Časté dotazy"
+  pageRef = "/caste-dotazy"
+  weight = 50
+[[menus.main]]
+  name = "Kontakt"
+  pageRef = "/kontakt"
+  weight = 60

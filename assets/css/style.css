@@ -1,0 +1,104 @@
+:root {
+  --green: #8cbf2d;        /* barva loga */
+  --green-dark: #4f7a12;   /* odkazy a nadpisy, čitelné na bílé */
+  --green-tint: #f3f8ea;
+  --text: #2b2b2b;
+  --muted: #666;
+  --line: #e3e6de;
+  --radius: 10px;
+  --wrap: 72rem;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: var(--text);
+  background: #fff;
+}
+
+.wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 1.25rem; }
+
+a { color: var(--green-dark); text-underline-offset: 0.15em; }
+a:hover { color: #000; }
+
+h1, h2, h3 { line-height: 1.25; color: #1f1f1f; }
+h1 { font-size: 2rem; margin: 2rem 0 1rem; }
+h2 { font-size: 1.35rem; margin: 2rem 0 0.75rem; }
+h3 { font-size: 1.1rem; margin: 1.5rem 0 0.5rem; }
+
+img { max-width: 100%; height: auto; }
+
+/* Hlavička */
+.site-header { border-bottom: 3px solid var(--green); }
+.header-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-top: 0.75rem; padding-bottom: 0.25rem; }
+.logo img { display: block; width: 176px; height: auto; }
+.phone { font-weight: 700; font-size: 1.2rem; text-decoration: none; white-space: nowrap; }
+.phone::before { content: "☎ "; color: var(--green); }
+
+.main-nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; padding-top: 0.5rem; padding-bottom: 0.75rem; }
+.main-nav a { color: var(--muted); text-decoration: none; font-weight: 600; padding: 0.2rem 0; border-bottom: 2px solid transparent; }
+.main-nav a:hover, .main-nav a[aria-current="page"] { color: var(--green-dark); border-bottom-color: var(--green); }
+
+/* Úvodní stránka */
+.intro { font-size: 1.15rem; max-width: 46rem; margin: 2rem 0 1.5rem; }
+.intro h1 { margin-top: 0; }
+.intro strong { color: var(--green-dark); }
+
+.cards { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+@media (min-width: 52rem) {
+  .cards { grid-template-columns: repeat(3, 1fr); }
+}
+
+.card {
+  display: flex; flex-direction: column;
+  border: 1px solid var(--line); border-top: 4px solid var(--green);
+  border-radius: var(--radius); padding: 1.25rem 1.25rem 1rem; background: #fff;
+}
+.card h2 { margin: 0 0 0.5rem; font-size: 1.3rem; }
+.card h2 a { color: inherit; text-decoration: none; }
+.card-body { flex: 1; }
+.card-body p:first-child { margin-top: 0; }
+.card-more { margin: 0.75rem 0 0; font-weight: 600; }
+
+/* Tlačítko: odkaz, který je v Markdownu sám v tučném písmu, např. **[Přihlásit se](/prihlaska/)** */
+.card-body strong > a:only-child, .page strong > a:only-child {
+  display: inline-block; background: var(--green-dark); color: #fff; text-decoration: none;
+  padding: 0.5rem 1rem; border-radius: 6px;
+}
+.card-body strong > a:only-child:hover, .page strong > a:only-child:hover { background: #33520a; }
+
+.home-contact {
+  margin: 2.5rem 0; padding: 1.25rem 1.5rem; background: var(--green-tint); border-radius: var(--radius);
+}
+.home-contact h2 { margin-top: 0; }
+
+/* Podstránky */
+.page { max-width: 46rem; padding-bottom: 2rem; }
+
+table { border-collapse: collapse; width: 100%; margin: 1rem 0 1.5rem; }
+th, td { text-align: left; padding: 0.55rem 0.75rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { background: var(--green-tint); }
+td:last-child, th:last-child { white-space: nowrap; }
+
+/* Patička */
+.site-footer { margin-top: 3rem; border-top: 3px solid var(--green); background: #fafaf8; color: var(--muted); font-size: 0.95rem; }
+.footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; padding-top: 1.25rem; padding-bottom: 1.5rem; }
+.footer-contact p { margin: 0.2rem 0; }
+.copy { margin: 0; align-self: flex-end; }
+
+@media (max-width: 36rem) {
+  h1 { font-size: 1.6rem; }
+  .logo img { width: 140px; }
+  .phone { font-size: 1.05rem; }
+}
+
+@media print {
+  .main-nav, .card-more { display: none; }
+  .cards { grid-template-columns: 1fr; }
+}

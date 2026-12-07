@@ -1,0 +1,8 @@
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    {{- if not .IsHome }}{{ with site.GetPage "/kontakt" }}
+    <div class="footer-contact">{{ .Summary }}</div>
+    {{- end }}{{ end }}
+    <p class="copy">© 2006–{{ now.Year }} {{ site.Title }}</p>
+  </div>
+</footer>

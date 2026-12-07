@@ -1,0 +1,11 @@
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="{{ "" | relURL }}"><img src="{{ "img/logo.png" | relURL }}" alt="{{ site.Title }}" width="176" height="82"></a>
+    <a class="phone" href="tel:+420{{ replace site.Params.telefon " " "" }}">{{ site.Params.telefon }}</a>
+  </div>
+  <nav class="wrap main-nav" aria-label="Hlavní menu">
+    {{- range site.Menus.main }}
+    <a href="{{ .URL }}"{{ if $.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a>
+    {{- end }}
+  </nav>
+</header>

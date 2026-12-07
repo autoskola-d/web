@@ -1,0 +1,27 @@
+{{ define "main" }}
+<section class="intro">
+  {{ .Content }}
+</section>
+
+{{/* Karty: všechny stránky, které mají ve frontmatteru „uvod: číslo“, seřazené podle čísla.
+     Text karty = část stránky nad značkou <!--more-->. */}}
+{{- $karty := where site.RegularPages "Params.uvod" "ne" nil }}
+{{- $karty = $karty.ByParam "uvod" }}
+<section class="cards">
+  {{- range $karty }}
+  <article class="card">
+    <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+    <div class="card-body">{{ .Summary }}</div>
+    <p class="card-more"><a href="{{ .RelPermalink }}">Podrobnosti →</a></p>
+  </article>
+  {{- end }}
+</section>
+
+{{- with site.GetPage "/kontakt" }}
+<section class="home-contact">
+  <h2>Kde nás najdete</h2>
+  {{ .Summary }}
+  <p class="card-more"><a href="{{ .RelPermalink }}">Provozní doba a doprava →</a></p>
+</section>
+{{- end }}
+{{ end }}
