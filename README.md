@@ -2,6 +2,8 @@
 
 Web Autoškoly D. Statický web generovaný [Hugem](https://gohugo.io/) z Markdownu, hostovaný na GitHub Pages.
 
+**Náhled webu (GitHub Pages): <https://autoskola-d.github.io/web/>**
+
 **Návod k úpravám obsahu: [NAVOD.md](NAVOD.md)**
 
 ## Struktura
