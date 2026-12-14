@@ -36,3 +36,7 @@ Vyžaduje Hugo ≥ 0.146 (nová struktura `layouts/`). Verze pro produkci je v `
 Push do `main` spustí workflow, které web sestaví a nasadí na GitHub Pages. V nastavení repozitáře musí být **Settings → Pages → Source: GitHub Actions**.
 
 Vlastní doména: **Settings → Pages → Custom domain** = `autoskola-d.cz`, v DNS pak záznamy podle [dokumentace GitHub Pages](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site).
+
+## Autorská práva
+
+© Autoškola D. Obsah webu (texty, logo, fotografie) nesmí být bez souhlasu použit jinde.
