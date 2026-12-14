@@ -23,17 +23,15 @@ hugo.toml           konfigurace a hlavní menu
 
 Žádné téma, žádné npm, žádný JavaScript. Jedinou závislostí je binárka Hugo ve verzi zamčené ve workflow.
 
-## Lokální náhled
-
-```
-hugo server
-```
-
-Vyžaduje Hugo ≥ 0.146 (nová struktura `layouts/`). Verze pro produkci je v `.github/workflows/deploy.yml`.
-
 ## Nasazení
 
-Push do `main` spustí workflow, které web sestaví a nasadí na GitHub Pages. V nastavení repozitáře musí být **Settings → Pages → Source: GitHub Actions**.
+Push do `main` spustí workflow, které web sestaví a nasadí na GitHub Pages. V nastavení repozitáře musí být **Settings → Pages → Source: GitHub Actions**. Verze Huga je zamčená v `.github/workflows/deploy.yml`.
+
+## Sestavené stránky
+
+Vygenerované HTML v repozitáři není. Vzniká při každém běhu workflow a rovnou se nasazuje na GitHub Pages.
+
+Sestavené stránky si můžete stáhnout v záložce **Actions**: otevřete konkrétní běh workflow **Sestavení a zveřejnění webu** a dole v sekci **Artifacts** stáhněte `github-pages`. Je to archiv s přesně tou verzí webu, která byla nasazená.
 
 Vlastní doména: **Settings → Pages → Custom domain** = `autoskola-d.cz`, v DNS pak záznamy podle [dokumentace GitHub Pages](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site).
 
