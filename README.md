@@ -23,10 +23,6 @@ hugo.toml           konfigurace a hlavní menu
 
 Žádné téma, žádné npm, žádný JavaScript. Jedinou závislostí je binárka Hugo ve verzi zamčené ve workflow.
 
-## Nasazení
-
-Push do `main` spustí workflow, které web sestaví a nasadí na GitHub Pages. V nastavení repozitáře musí být **Settings → Pages → Source: GitHub Actions**. Verze Huga je zamčená v `.github/workflows/deploy.yml`.
-
 ## Sestavené stránky
 
 Vygenerované HTML v repozitáři není. Vzniká při každém běhu workflow a rovnou se nasazuje na GitHub Pages.
