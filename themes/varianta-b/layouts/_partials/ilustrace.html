@@ -1,55 +1,30 @@
 {{- /* Jednoduché vlastní ilustrace v SVG. Parametr: hero | auto | budiky | prukaz */ -}}
 {{- if eq . "hero" -}}
-<svg viewBox="0 0 440 320" xmlns="http://www.w3.org/2000/svg">
-  <!-- klidné pozadí -->
-  <circle cx="225" cy="160" r="150" fill="#ebe3d5"/>
+<svg viewBox="0 0 440 300" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="230" cy="150" r="140" fill="#ebe3d5"/>
+  <circle cx="330" cy="70" r="34" fill="#f4c430" opacity=".85"/>
+  <!-- silueta vozu jednou linkou, stejná jako v logu -->
+  <g transform="translate(70 92)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 112 V62 C 14 44, 24 30, 38 24 C 46 21, 54 20, 66 20 L168 20 Q186 20 200 28 L224 38 L268 42 Q286 44 286 60 V112" stroke="#13233f" stroke-width="8"/>
+    <path d="M14 112 H44 M110 112 H190 M256 112 H286" stroke="#13233f" stroke-width="8"/>
+    <circle cx="77" cy="112" r="26" stroke="#3f7d1c" stroke-width="8"/>
+    <circle cx="223" cy="112" r="26" stroke="#3f7d1c" stroke-width="8"/>
+    <path d="M100 14 L108 -2 H160 L168 14" stroke="#13233f" stroke-width="6"/>
+  </g>
   <!-- silnice -->
-  <rect x="10" y="260" width="420" height="8" rx="4" fill="#13233f"/>
-  <path d="M40 286 H110 M160 286 H230 M280 286 H350" stroke="#b9b2a5" stroke-width="6" stroke-linecap="round"/>
-  <!-- střešní znak AUTOŠKOLA -->
-  <g transform="translate(206 80)">
-    <path d="M-62 34 L-46 0 H46 L62 34 Z" fill="#fff" stroke="#13233f" stroke-width="5" stroke-linejoin="round"/>
-    <text x="0" y="25" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="13.5" letter-spacing=".5" fill="#13233f">AUTOŠKOLA</text>
-    <rect x="-30" y="34" width="10" height="10" fill="#13233f"/>
-    <rect x="20" y="34" width="10" height="10" fill="#13233f"/>
-  </g>
-  <!-- karoserie (stejná silueta jako v logu, uzavřená) -->
-  <g transform="translate(40 100) scale(1.2)">
-    <path d="M14 112 V62 C 14 44, 24 30, 38 24 C 46 21, 54 20, 66 20 L168 20 Q186 20 200 28 L224 38 L268 42 Q286 44 286 60 V112 Z" fill="#fff" stroke="#13233f" stroke-width="5" stroke-linejoin="round"/>
-    <!-- okna -->
-    <path d="M34 58 C 36 44, 44 34, 60 32 H120 V58 Z" fill="#cfdbe6" stroke="#13233f" stroke-width="4" stroke-linejoin="round"/>
-    <path d="M128 32 H168 Q182 32 192 38 L214 56 V58 H128 Z" fill="#cfdbe6" stroke="#13233f" stroke-width="4" stroke-linejoin="round"/>
-    <!-- linie dveří a boku -->
-    <path d="M124 32 V104 M20 76 H280" stroke="#13233f" stroke-width="3" opacity=".5"/>
-    <!-- zelený pruh -->
-    <rect x="16" y="84" width="268" height="8" fill="#8cbf2d"/>
-    <!-- světla -->
-    <rect x="270" y="56" width="14" height="10" rx="3" fill="#f4c430" stroke="#13233f" stroke-width="3"/>
-    <rect x="15" y="62" width="9" height="12" rx="2" fill="#c0392b"/>
-  </g>
-  <!-- kola -->
-  <g fill="#13233f"><circle cx="122" cy="234" r="28"/><circle cx="318" cy="234" r="28"/></g>
-  <g fill="#e2e5ea"><circle cx="122" cy="234" r="11"/><circle cx="318" cy="234" r="11"/></g>
+  <path d="M30 244 H410" stroke="#13233f" stroke-width="6" stroke-linecap="round"/>
+  <path d="M60 266 H120 M170 266 H230 M280 266 H340" stroke="#8cbf2d" stroke-width="6" stroke-linecap="round"/>
 </svg>
 {{- else if eq . "auto" -}}
 <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
-  <!-- střešní znak -->
-  <path d="M58 57 L69 34 H131 L142 57 Z" fill="#fff" stroke="#13233f" stroke-width="5" stroke-linejoin="round"/>
-  <text x="100" y="51" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="9.5" letter-spacing=".4" fill="#13233f">AUTOŠKOLA</text>
-  <!-- pneumatiky -->
-  <rect x="38" y="140" width="26" height="30" rx="7" fill="#13233f"/>
-  <rect x="136" y="140" width="26" height="30" rx="7" fill="#13233f"/>
-  <!-- karoserie zepředu -->
-  <path d="M56 104 L70 64 Q73 56 82 56 H118 Q127 56 130 64 L144 104 Z" fill="#cfdbe6" stroke="#13233f" stroke-width="6" stroke-linejoin="round"/>
-  <path d="M30 116 Q30 104 44 102 H156 Q170 104 170 116 V146 Q170 152 164 152 H36 Q30 152 30 146 Z" fill="#fff" stroke="#13233f" stroke-width="6" stroke-linejoin="round"/>
-  <!-- světla, maska -->
-  <rect x="40" y="114" width="26" height="14" rx="5" fill="#f4c430" stroke="#13233f" stroke-width="4"/>
-  <rect x="134" y="114" width="26" height="14" rx="5" fill="#f4c430" stroke="#13233f" stroke-width="4"/>
-  <rect x="78" y="116" width="44" height="12" rx="4" fill="none" stroke="#13233f" stroke-width="4"/>
-  <!-- zelený pruh a SPZ s písmenem B -->
-  <rect x="33" y="134" width="134" height="6" fill="#8cbf2d"/>
-  <rect x="80" y="138" width="40" height="18" rx="3" fill="#fff" stroke="#13233f" stroke-width="3"/>
-  <text x="100" y="153" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="15" fill="#3f7d1c">B</text>
+  <rect x="22" y="22" width="156" height="156" rx="34" fill="#fff" stroke="#13233f" stroke-width="6"/>
+  <g transform="translate(40 92) scale(.4)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 112 V62 C 14 44, 24 30, 38 24 C 46 21, 54 20, 66 20 L168 20 Q186 20 200 28 L224 38 L268 42 Q286 44 286 60 V112" stroke="#13233f" stroke-width="14"/>
+    <path d="M14 112 H44 M110 112 H190 M256 112 H286" stroke="#13233f" stroke-width="14"/>
+    <circle cx="77" cy="112" r="26" stroke="#3f7d1c" stroke-width="14"/>
+    <circle cx="223" cy="112" r="26" stroke="#3f7d1c" stroke-width="14"/>
+  </g>
+  <text x="100" y="84" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="58" fill="#3f7d1c">B</text>
 </svg>
 {{- else if eq . "budiky" -}}
 <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
