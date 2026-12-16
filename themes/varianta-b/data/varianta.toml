@@ -1,7 +1,5 @@
 # Data jen pro ukázkovou variantu B. Pokud se varianta ujme, přesunou se do content/.
 
-stitek = "Autoškola · Praha 6 · Řidičák sk. B"
-
 [[cisla]]
   hodnota = "1 : 1"
   popis = "výhradně individuální výcvik"
