@@ -174,7 +174,6 @@ td:last-child, th:last-child { white-space: nowrap; }
 /* Patička */
 .site-footer { background: var(--ink); color: #d9dfea; padding: 3rem 0 2rem; }
 .site-footer a { color: #fff; }
-.footer-logo { width: 200px; margin-bottom: 2rem; }
 .footer-grid { display: grid; gap: 2rem; }
 .footer-panel { background: var(--ink-2); border-radius: var(--r-lg); padding: 1.5rem 1.75rem; }
 .footer-panel h2 { color: #fff; margin: 0 0 .75rem; font-size: 1.6rem; }
