@@ -3,6 +3,7 @@
 baseURL = "https://autoskola-d.cz/"
 languageCode = "cs"
 title = "Autoškola D"
+theme = "zakladni"   # vzhled webu, složka themes/
 timeZone = "Europe/Prague"
 enableRobotsTXT = true
 disableKinds = ["taxonomy", "term", "rss"]

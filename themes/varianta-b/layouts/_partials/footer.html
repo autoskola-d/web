@@ -1,0 +1,20 @@
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      {{- with site.GetPage "/kontakt" }}
+      <section class="footer-panel">
+        <h2>Kde nás najdete</h2>
+        {{ .Summary }}
+        <p><a class="link-arrow" href="{{ .RelPermalink }}">Provozní doba a doprava <span aria-hidden="true">→</span></a></p>
+      </section>
+      {{- end }}
+      <nav class="footer-nav" aria-label="Odkazy v patičce">
+        {{- range site.Menus.main }}
+        <a href="{{ .URL }}">{{ .Name }}</a>
+        {{- end }}
+        <a href="{{ "prihlaska/" | relURL }}">Přihláška</a>
+      </nav>
+    </div>
+    <p class="copy">© 2006–{{ now.Year }} {{ site.Title }}</p>
+  </div>
+</footer>

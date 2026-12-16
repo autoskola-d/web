@@ -33,8 +33,10 @@ jobs:
       - uses: actions/checkout@v4
       - id: pages
         uses: actions/configure-pages@v5
-      - name: Sestavení
+      - name: Sestavení (výchozí vzhled)
         run: hugo --gc --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
+      - name: Sestavení (ukázka varianty B)
+        run: hugo --gc --minify --theme varianta-b --baseURL "${{ steps.pages.outputs.base_url }}/varianta-b/" --destination public/varianta-b
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ./public

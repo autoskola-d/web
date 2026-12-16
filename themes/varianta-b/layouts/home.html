@@ -1,0 +1,58 @@
+{{ define "main" }}
+{{- $d := site.Data.varianta }}
+{{- $tel := printf "tel:+420%s" (replace site.Params.telefon " " "") }}
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-text">
+      <p class="eyebrow">{{ $d.stitek }}</p>
+      {{ .Content }}
+      <div class="hero-actions">
+        <a class="btn btn-primary btn-lg" href="{{ "prihlaska/" | relURL }}">Přihlásit se</a>
+        <a class="link-arrow" href="{{ $tel }}">Zavolat {{ site.Params.telefon }} <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">{{ partial "ilustrace.html" "hero" }}</div>
+  </div>
+</section>
+
+<section class="wrap stats-wrap">
+  <dl class="stats">
+    {{- range $d.cisla }}
+    <div><dt>{{ .hodnota }}</dt><dd>{{ .popis }}</dd></div>
+    {{- end }}
+  </dl>
+</section>
+
+{{- $karty := where site.RegularPages "Params.uvod" "ne" nil }}
+{{- $karty = $karty.ByParam "uvod" }}
+<section class="wrap section">
+  <h2 class="section-title">Co pro vás <span class="accent">uděláme</span></h2>
+  <div class="services">
+    {{- range $karty }}
+    {{- $k := index $d.karty .File.ContentBaseName | default dict }}
+    <article class="service service-{{ $k.barva | default "green" }}">
+      <div class="service-text">
+        {{ with $k.stitek }}<p class="service-label">{{ . }}</p>{{ end }}
+        <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+        <div class="service-body">{{ .Summary }}</div>
+        <p><a class="link-arrow" href="{{ .RelPermalink }}">Podrobnosti <span aria-hidden="true">→</span></a></p>
+      </div>
+      <div class="service-art" aria-hidden="true">{{ partial "ilustrace.html" ($k.obrazek | default "znacka") }}</div>
+    </article>
+    {{- end }}
+  </div>
+</section>
+
+<section class="steps-band">
+  <div class="wrap section">
+    <h2 class="section-title">Od prvního telefonu <span class="accent">k řidičáku</span></h2>
+    <ol class="steps">
+      {{- range $d.kroky }}
+      <li><h3>{{ .nadpis }}</h3><p>{{ .text }}</p></li>
+      {{- end }}
+    </ol>
+    <p class="steps-cta"><a class="btn btn-dark btn-lg" href="{{ "prihlaska/" | relURL }}">Jak se přihlásit</a>
+      <a class="link-arrow" href="{{ "caste-dotazy/" | relURL }}">Časté dotazy <span aria-hidden="true">→</span></a></p>
+  </div>
+</section>
+{{ end }}

@@ -1,0 +1,27 @@
+{{- $tel := printf "tel:+420%s" (replace site.Params.telefon " " "") }}
+<div class="topbar">
+  <div class="wrap topbar-inner">
+    <a href="{{ "kontakt/" | relURL }}">Dárkové poukazy na kurzy i jízdy <span aria-hidden="true">→</span></a>
+    <a class="topbar-tel" href="{{ $tel }}">{{ site.Params.telefon }}</a>
+  </div>
+</div>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="{{ "" | relURL }}"><img src="{{ "img/logo.png" | relURL }}" alt="{{ site.Title }}" width="150" height="70"></a>
+    <nav class="nav-desktop" aria-label="Hlavní menu">
+      {{- range site.Menus.main }}
+      <a href="{{ .URL }}"{{ if $.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a>
+      {{- end }}
+    </nav>
+    <a class="btn btn-primary header-cta" href="{{ "prihlaska/" | relURL }}">Přihláška</a>
+    <details class="nav-mobile">
+      <summary aria-label="Menu"><span></span><span></span><span></span></summary>
+      <nav aria-label="Hlavní menu">
+        {{- range site.Menus.main }}
+        <a href="{{ .URL }}"{{ if $.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a>
+        {{- end }}
+        <a href="{{ $tel }}">Zavolat {{ site.Params.telefon }}</a>
+      </nav>
+    </details>
+  </div>
+</header>

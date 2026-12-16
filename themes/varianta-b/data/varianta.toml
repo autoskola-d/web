@@ -1,0 +1,43 @@
+# Data jen pro ukázkovou variantu B. Pokud se varianta ujme, přesunou se do content/.
+
+stitek = "Autoškola · Praha 6 · Řidičák sk. B"
+
+[[cisla]]
+  hodnota = "1 : 1"
+  popis = "výhradně individuální výcvik"
+[[cisla]]
+  hodnota = "od 2006"
+  popis = "učíme řídit v Praze 6"
+[[cisla]]
+  hodnota = "8–14"
+  popis = "týdnů trvá standardní kurz"
+[[cisla]]
+  hodnota = "0 Kč"
+  popis = "za opravné zkoušky"
+
+# Štítek a barva karet služeb (podle názvu souboru v content/)
+[karty.kurz-b]
+  stitek = "Řidičák skupiny B"
+  barva = "green"
+  obrazek = "znacka"
+[karty.kondicni-jizdy]
+  stitek = "Pro řidiče s průkazem"
+  barva = "blue"
+  obrazek = "budiky"
+[karty.vraceni-ridicaku]
+  stitek = "Po vybodování nebo odnětí"
+  barva = "yellow"
+  obrazek = "prukaz"
+
+[[kroky]]
+  nadpis = "Zavoláte nám"
+  text = "Domluvíme první schůzku, nic nemusíte posílat předem."
+[[kroky]]
+  nadpis = "Zajdete k lékaři"
+  text = "Praktický lékař vám potvrdí zdravotní způsobilost."
+[[kroky]]
+  nadpis = "Absolvujete kurz"
+  text = "Teorie i jízdy individuálně, v termínech podle vás."
+[[kroky]]
+  nadpis = "Složíte zkoušku"
+  text = "Test z pravidel a jízda ve voze, ve kterém jste jezdili."

@@ -4,6 +4,8 @@ Web Autoškoly D. Statický web generovaný [Hugem](https://gohugo.io/) z Markdo
 
 **Náhled webu (GitHub Pages): <https://autoskola-d.github.io/web/>**
 
+**Ukázka varianty B: <https://autoskola-d.github.io/web/varianta-b/>**
+
 **Návod k úpravám obsahu: [NAVOD.md](NAVOD.md)**
 
 ## Struktura
@@ -15,8 +17,9 @@ content/            obsah, jeden .md soubor = jedna stránka
   kondicni-jizdy.md │ text nad <!--more--> = obsah karty)
   vraceni-ridicaku.md┘
   kontakt.md        text nad <!--more--> = adresa na hlavní stránce a v patičce
-layouts/            šablony (baseof, home, page, partials, render hooks)
-assets/css/         styl, jeden soubor, bez preprocesoru
+themes/zakladni/    výchozí vzhled (šablony a CSS)
+themes/varianta-b/  ukázka alternativního vzhledu
+layouts/_markup/    společné zpracování odkazů a obrázků
 static/             obrázky a dokumenty kopírované beze změny
 hugo.toml           konfigurace a hlavní menu
 ```

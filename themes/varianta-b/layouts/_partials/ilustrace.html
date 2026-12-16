@@ -1,0 +1,54 @@
+{{- /* Jednoduché vlastní ilustrace v SVG. Parametr: hero | znacka | budiky | prukaz */ -}}
+{{- if eq . "hero" -}}
+<svg viewBox="0 0 420 380" xmlns="http://www.w3.org/2000/svg">
+  <!-- silnice -->
+  <path d="M-20 330 C 90 300, 120 210, 210 190 S 360 150, 440 40" fill="none" stroke="#2f3a4d" stroke-width="58" stroke-linecap="round"/>
+  <path d="M-20 330 C 90 300, 120 210, 210 190 S 360 150, 440 40" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="22 18"/>
+  <!-- volant -->
+  <g transform="translate(205 175)">
+    <circle r="112" fill="#fff" opacity=".55"/>
+    <circle r="96" fill="none" stroke="#13233f" stroke-width="22"/>
+    <circle r="30" fill="#13233f"/>
+    <path d="M-86 -12 L-30 -6 M86 -12 L30 -6 M0 30 L0 86" stroke="#13233f" stroke-width="22" stroke-linecap="round"/>
+    <circle r="12" fill="#8cbf2d"/>
+  </g>
+  <!-- kužel -->
+  <g transform="translate(340 250)">
+    <path d="M-26 70 L-8 -20 L8 -20 L26 70 Z" fill="#f08a24"/>
+    <path d="M-16 20 L16 20 L20 40 L-20 40 Z" fill="#fff"/>
+    <rect x="-40" y="66" width="80" height="12" rx="4" fill="#d7701a"/>
+  </g>
+  <!-- značka -->
+  <g transform="translate(70 70)">
+    <rect x="-6" y="40" width="12" height="90" fill="#9aa3ad"/>
+    <rect x="-42" y="-36" width="84" height="84" rx="16" fill="#f4c430" stroke="#13233f" stroke-width="6"/>
+    <text x="0" y="24" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="56" fill="#13233f">D</text>
+  </g>
+</svg>
+{{- else if eq . "znacka" -}}
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <rect x="94" y="120" width="12" height="80" fill="#9aa3ad"/>
+  <rect x="40" y="30" width="120" height="110" rx="22" fill="#fff" stroke="#13233f" stroke-width="8"/>
+  <text x="100" y="114" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="80" fill="#3f7d1c">B</text>
+</svg>
+{{- else if eq . "budiky" -}}
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="100" cy="110" r="70" fill="#fff" stroke="#13233f" stroke-width="8"/>
+  <path d="M52 140 A 56 56 0 1 1 148 140" fill="none" stroke="#cfe0f5" stroke-width="14" stroke-linecap="round"/>
+  <path d="M52 140 A 56 56 0 0 1 100 54" fill="none" stroke="#2f6fd1" stroke-width="14" stroke-linecap="round"/>
+  <path d="M100 110 L74 74" stroke="#13233f" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="100" cy="110" r="10" fill="#13233f"/>
+</svg>
+{{- else if eq . "prukaz" -}}
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <g transform="rotate(-8 100 100)">
+    <rect x="22" y="52" width="156" height="100" rx="14" fill="#fff" stroke="#13233f" stroke-width="8"/>
+    <rect x="38" y="72" width="44" height="56" rx="6" fill="#f4c430"/>
+    <rect x="94" y="76" width="66" height="10" rx="5" fill="#13233f"/>
+    <rect x="94" y="98" width="52" height="10" rx="5" fill="#9aa3ad"/>
+    <rect x="94" y="118" width="60" height="10" rx="5" fill="#9aa3ad"/>
+  </g>
+  <circle cx="150" cy="150" r="30" fill="#3f7d1c"/>
+  <path d="M136 151 L146 161 L165 140" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+{{- end -}}
