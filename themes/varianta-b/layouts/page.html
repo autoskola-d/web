@@ -1,8 +1,19 @@
 {{ define "main" }}
-<section class="page-hero">
-  <div class="wrap"><h1>{{ .Title }}</h1></div>
+{{- $k := index site.Data.varianta.karty .File.ContentBaseName | default dict }}
+<section class="page-hero page-hero-{{ $k.barva | default "plain" }}">
+  <div class="wrap page-hero-inner">
+    <div>
+      <p class="page-label"><a href="{{ "" | relURL }}">Úvod</a>{{ with $k.stitek }} <span aria-hidden="true">·</span> {{ . }}{{ end }}</p>
+      <h1>{{ .Title }}</h1>
+    </div>
+    {{- with $k.obrazek }}
+    <div class="page-hero-art" aria-hidden="true">{{ partial "ilustrace.html" . }}</div>
+    {{- end }}
+  </div>
 </section>
-<article class="wrap page">
-  {{ .Content }}
-</article>
+<div class="wrap">
+  <article class="page">
+    {{ .Content }}
+  </article>
+</div>
 {{ end }}
