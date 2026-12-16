@@ -59,7 +59,7 @@ h3 { font-size: 1.35rem; margin: 1.75rem 0 .5rem; }
 /* Hlavička */
 .site-header { background: #fff; border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 10; }
 .header-inner { display: flex; align-items: center; gap: 1rem; padding-top: .6rem; padding-bottom: .6rem; }
-.logo img { width: 130px; }
+.logo img { width: 140px; }
 .nav-desktop { display: none; gap: 1.5rem; margin-left: auto; }
 .nav-desktop a { font-weight: 700; text-decoration: none; font-size: 1.05rem; padding: .3rem 0; border-bottom: 3px solid transparent; }
 .nav-desktop a:hover, .nav-desktop a[aria-current="page"] { border-bottom-color: var(--brand); color: var(--ink); }
@@ -75,7 +75,7 @@ h3 { font-size: 1.35rem; margin: 1.75rem 0 .5rem; }
   .nav-desktop { display: flex; }
   .header-cta { margin-left: 1rem; }
   .nav-mobile { display: none; }
-  .logo img { width: 150px; }
+  .logo img { width: 170px; }
 }
 
 /* Hero */
@@ -174,6 +174,7 @@ td:last-child, th:last-child { white-space: nowrap; }
 /* Patička */
 .site-footer { background: var(--ink); color: #d9dfea; padding: 3rem 0 2rem; }
 .site-footer a { color: #fff; }
+.footer-logo { width: 200px; margin-bottom: 2rem; }
 .footer-grid { display: grid; gap: 2rem; }
 .footer-panel { background: var(--ink-2); border-radius: var(--r-lg); padding: 1.5rem 1.75rem; }
 .footer-panel h2 { color: #fff; margin: 0 0 .75rem; font-size: 1.6rem; }
