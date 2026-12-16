@@ -22,7 +22,7 @@
 html { -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-family: ui-serif, Georgia, Cambria, "Noto Serif", "Times New Roman", serif;  /* patkové písmo platformy */
   font-size: 1.125rem;     /* 18 px – i na mobilu */
   line-height: 1.6;
   color: var(--ink);
@@ -33,7 +33,7 @@ img, svg { max-width: 100%; height: auto; display: block; }
 a { color: var(--ink); text-underline-offset: .2em; text-decoration-thickness: 2px; }
 a:hover { color: var(--green); }
 
-h1, h2, h3 { color: var(--ink); line-height: 1.12; letter-spacing: -0.02em; font-weight: 800; }
+h1, h2, h3 { color: var(--ink); line-height: 1.15; letter-spacing: -0.005em; font-weight: 700; }
 h1 { font-size: clamp(2.4rem, 6vw, 4rem); margin: .25rem 0 1rem; }
 h2 { font-size: clamp(1.7rem, 3.6vw, 2.4rem); margin: 2.5rem 0 1rem; }
 h3 { font-size: 1.35rem; margin: 1.75rem 0 .5rem; }
@@ -100,7 +100,7 @@ h3 { font-size: 1.35rem; margin: 1.75rem 0 .5rem; }
 .stats div { text-align: center; padding: .75rem .5rem; }
 .stats div + div { border-left: 1px solid var(--line); }
 .stats div:nth-child(3) { border-left: 0; }
-.stats dt { font-size: clamp(1.7rem, 4vw, 2.4rem); font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; }
+.stats dt { font-size: clamp(1.7rem, 4vw, 2.4rem); font-weight: 700; letter-spacing: 0; line-height: 1.1; }
 .stats dd { margin: .25rem 0 0; color: var(--muted); font-size: 1rem; line-height: 1.35; }
 @media (min-width: 52rem) {
   .stats { grid-template-columns: repeat(4, 1fr); padding: 1.5rem 1rem; }
