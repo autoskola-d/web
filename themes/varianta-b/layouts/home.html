@@ -36,7 +36,7 @@
         <div class="service-body">{{ .Summary }}</div>
         <p><a class="link-arrow" href="{{ .RelPermalink }}">Podrobnosti <span aria-hidden="true">→</span></a></p>
       </div>
-      <div class="service-art" aria-hidden="true">{{ partial "ilustrace.html" ($k.obrazek | default "znacka") }}</div>
+      <div class="service-art" aria-hidden="true">{{ partial "ilustrace.html" ($k.obrazek | default "auto") }}</div>
     </article>
     {{- end }}
   </div>

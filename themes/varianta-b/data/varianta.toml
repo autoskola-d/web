@@ -17,7 +17,7 @@
 [karty.kurz-b]
   stitek = "Řidičák skupiny B"
   barva = "green"
-  obrazek = "znacka"
+  obrazek = "auto"
 [karty.kondicni-jizdy]
   stitek = "Pro řidiče s průkazem"
   barva = "blue"
