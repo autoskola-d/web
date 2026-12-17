@@ -1,3 +1,6 @@
+# Fotka v hero; bez ní se zobrazí ilustrace. Zatím jen zástupná fotka.
+hero_foto = "img/hero-placeholder.jpg"
+
 # Data jen pro ukázkovou variantu B. Pokud se varianta ujme, přesunou se do content/.
 
 [[cisla]]
