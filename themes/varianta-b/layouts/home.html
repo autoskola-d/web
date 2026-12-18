@@ -11,7 +11,7 @@
       </div>
     </div>
     {{- with $d.hero_foto }}
-    <div class="hero-photo"><img src="{{ . | relURL }}" alt="" width="1400" height="875" fetchpriority="high"></div>
+    <div class="hero-photo"><img src="{{ . | relURL }}" alt="" width="1400" height="1050" fetchpriority="high"></div>
     {{- else }}
     <div class="hero-art" aria-hidden="true">{{ partial "ilustrace.html" "hero" }}</div>
     {{- end }}
